@@ -2,17 +2,22 @@ class Solution {
 public:
     int minimumLength(string s) {
         int n=s.length();
-        int deleted=0;
         vector<int> freq(26,0);
-        for(int i=0;i<n;i++){
+        for(char &ch:s){
+            freq[ch-'a']++;
+        }
+        int result=0;
 
-            freq[s[i]-'a']++;
+        for(int i=0;i<26;i++){
+            if(freq[i]==0) 
+                continue;
 
-            if(freq[s[i]-'a']==3){
-                freq[s[i]-'a']-=2; //delete two characters
-                deleted+=2;
+            if(freq[i]%2==0){
+                result+=2;
+            } else {
+                result+=1;
             }
         }
-        return n-deleted;
+        return result;
     }
 };
