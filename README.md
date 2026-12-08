@@ -21,6 +21,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayandafadar/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
