@@ -24,6 +24,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayandafadar/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 ## Depth-First Search
@@ -69,6 +70,11 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 <!---LeetCode Topics End-->
