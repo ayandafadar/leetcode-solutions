@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ayandafadar/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ayandafadar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
@@ -42,6 +43,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ayandafadar/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -70,6 +72,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ayandafadar/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
