@@ -8,6 +8,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ayandafadar/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ayandafadar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -16,6 +17,7 @@
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -45,11 +47,13 @@
 | ------- | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ayandafadar/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 ## Math
 | Problem Name | Difficulty |
