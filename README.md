@@ -22,6 +22,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -89,5 +90,14 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
