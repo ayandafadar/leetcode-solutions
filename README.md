@@ -30,6 +30,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayandafadar/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/ayandafadar/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,4 +86,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
