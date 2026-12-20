@@ -10,6 +10,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ayandafadar/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayandafadar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/ayandafadar/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ayandafadar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
@@ -105,11 +106,13 @@
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ayandafadar/leetcode-solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/ayandafadar/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/ayandafadar/leetcode-solutions/tree/main/0901-online-stock-span/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/ayandafadar/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
