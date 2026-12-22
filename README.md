@@ -14,6 +14,7 @@
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ayandafadar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ayandafadar/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ayandafadar/leetcode-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayandafadar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -65,6 +66,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayandafadar/leetcode-solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ayandafadar/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -97,6 +99,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayandafadar/leetcode-solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/ayandafadar/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
