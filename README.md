@@ -76,6 +76,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ayandafadar/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [3360-stone-removal-game](https://github.com/ayandafadar/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Simulation
@@ -130,4 +131,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayandafadar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ayandafadar/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
