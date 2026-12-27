@@ -18,6 +18,7 @@
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ayandafadar/leetcode-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayandafadar/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ayandafadar/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -27,6 +28,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayandafadar/leetcode-solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ayandafadar/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -68,6 +70,7 @@
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ayandafadar/leetcode-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayandafadar/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ayandafadar/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +87,7 @@
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/ayandafadar/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ayandafadar/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
