@@ -11,6 +11,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/ayandafadar/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayandafadar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/ayandafadar/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2109-adding-spaces-to-a-string](https://github.com/ayandafadar/leetcode-solutions/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/ayandafadar/leetcode-solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ayandafadar/leetcode-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
@@ -43,6 +44,7 @@
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/ayandafadar/leetcode-solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayandafadar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayandafadar/leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2109-adding-spaces-to-a-string](https://github.com/ayandafadar/leetcode-solutions/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayandafadar/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/ayandafadar/leetcode-solutions/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -86,6 +88,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2109-adding-spaces-to-a-string](https://github.com/ayandafadar/leetcode-solutions/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/ayandafadar/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayandafadar/leetcode-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/ayandafadar/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -137,6 +140,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayandafadar/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/ayandafadar/leetcode-solutions/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
