@@ -105,6 +105,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/ayandafadar/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/ayandafadar/leetcode-solutions/tree/main/2389-longest-subsequence-with-limited-sum/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -149,4 +150,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/ayandafadar/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/ayandafadar/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
